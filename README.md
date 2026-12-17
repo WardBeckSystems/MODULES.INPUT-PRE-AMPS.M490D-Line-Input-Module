@@ -15,6 +15,8 @@ Ward-Beck Systems M490D, 1978|11. Wiki page: [M490D on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [8 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Mechanical
